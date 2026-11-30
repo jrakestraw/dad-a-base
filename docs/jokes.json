@@ -1,6 +1,6 @@
 {
- "version": 7,
- "updated": "2026-11-23",
+ "version": 8,
+ "updated": "2026-11-30",
  "jokes": [
   {
    "id": 1,
@@ -2491,6 +2491,131 @@
    "id": 498,
    "s": "Why was the math lesson so long?",
    "p": "The teacher kept going off on a tangent."
+  },
+  {
+   "id": 499,
+   "s": "What do you call a dog that loves bubble baths?",
+   "p": "A shampoodle."
+  },
+  {
+   "id": 500,
+   "s": "What do you call a fish that practices medicine?",
+   "p": "A sturgeon."
+  },
+  {
+   "id": 501,
+   "s": "Why did the student wear glasses in math class?",
+   "p": "To improve her di-vision."
+  },
+  {
+   "id": 502,
+   "s": "What did the tree say when spring finally arrived?",
+   "p": "What a re-leaf."
+  },
+  {
+   "id": 503,
+   "s": "What's a librarian's favorite vegetable?",
+   "p": "Quiet peas."
+  },
+  {
+   "id": 504,
+   "s": "Why did the T. rex need a bandage?",
+   "p": "It had a dino-sore."
+  },
+  {
+   "id": 505,
+   "s": "Why was the suitcase so good at its job?",
+   "p": "It knew how to carry on."
+  },
+  {
+   "id": 506,
+   "s": "What kind of bow can't be tied?",
+   "p": "A rainbow."
+  },
+  {
+   "id": 507,
+   "s": "What did the bowling pins do when they got upset?",
+   "p": "They went on strike."
+  },
+  {
+   "id": 508,
+   "s": "What did the biologist wear on a first date?",
+   "p": "Designer genes."
+  },
+  {
+   "id": 509,
+   "s": "What do planets like to read?",
+   "p": "Comet books."
+  },
+  {
+   "id": 510,
+   "s": "What do you call Santa when he takes a break?",
+   "p": "Santa Pause."
+  },
+  {
+   "id": 511,
+   "s": "Why are ghosts great cheerleaders?",
+   "p": "They have lots of spirit."
+  },
+  {
+   "id": 512,
+   "s": "Why did the mirror go to school?",
+   "p": "To work on its reflection."
+  },
+  {
+   "id": 513,
+   "s": "Why did the stapler break up with the paper?",
+   "p": "It felt too attached."
+  },
+  {
+   "id": 514,
+   "s": "Why couldn't the runner listen to music?",
+   "p": "She broke the record."
+  },
+  {
+   "id": 515,
+   "s": "Why did the clock in the cafeteria run slow?",
+   "p": "It always went back for seconds."
+  },
+  {
+   "id": 516,
+   "s": "What does cheese say when it looks in the mirror?",
+   "p": "Halloumi."
+  },
+  {
+   "id": 517,
+   "s": "Why did the grapefruit fail its driving test?",
+   "p": "It kept peeling out."
+  },
+  {
+   "id": 518,
+   "s": "Why don't elephants use computers?",
+   "p": "They're afraid of the mouse."
+  },
+  {
+   "id": 519,
+   "s": "What do you call a cow with a twitch?",
+   "p": "Beef jerky."
+  },
+  {
+   "id": 520,
+   "s": "What's a duck's favorite snack?",
+   "p": "Cheese and quackers."
+  },
+  {
+   "id": 521,
+   "s": "Why did the horse sit down?",
+   "p": "It was feeling a little unstable."
+  },
+  {
+   "id": 522,
+   "s": "What do you call a bunny with a lot of money?",
+   "p": "A million-hare."
+  },
+  {
+   "id": 523,
+   "s": "Why did the pilot pass every test?",
+   "p": "It was plane and simple."
   }
  ]
 }
