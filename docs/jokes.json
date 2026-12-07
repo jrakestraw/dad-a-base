@@ -1,6 +1,6 @@
 {
- "version": 8,
- "updated": "2026-11-30",
+ "version": 9,
+ "updated": "2026-12-07",
  "jokes": [
   {
    "id": 1,
@@ -2616,6 +2616,131 @@
    "id": 523,
    "s": "Why did the pilot pass every test?",
    "p": "It was plane and simple."
+  },
+  {
+   "id": 524,
+   "s": "Why did the spoon feel so tired?",
+   "p": "It was all stirred out."
+  },
+  {
+   "id": 525,
+   "s": "What do you call a snake that builds houses?",
+   "p": "A boa constructor."
+  },
+  {
+   "id": 526,
+   "s": "Why did the trumpet player get kicked out of the library?",
+   "p": "He kept tooting his own horn."
+  },
+  {
+   "id": 527,
+   "s": "Why did the burger go to the gym?",
+   "p": "To get better buns."
+  },
+  {
+   "id": 528,
+   "s": "Why did the pancake go to the doctor?",
+   "p": "It was feeling flat."
+  },
+  {
+   "id": 529,
+   "s": "What do you call a pickle that runs the company?",
+   "p": "A big dill."
+  },
+  {
+   "id": 530,
+   "s": "Why do cows have hooves instead of feet?",
+   "p": "Because they lactose."
+  },
+  {
+   "id": 531,
+   "s": "Why did the turtle cross the road?",
+   "p": "To get to the shell station."
+  },
+  {
+   "id": 532,
+   "s": "Why are horses always so negative?",
+   "p": "They say nay to everything."
+  },
+  {
+   "id": 533,
+   "s": "What do you call a bear with no socks on?",
+   "p": "Barefoot."
+  },
+  {
+   "id": 534,
+   "s": "Why did the chef quit her job?",
+   "p": "She ran out of thyme."
+  },
+  {
+   "id": 535,
+   "s": "Why did the cartoonist get fired?",
+   "p": "He kept drawing a blank."
+  },
+  {
+   "id": 536,
+   "s": "Why did the teacher's eyes cross?",
+   "p": "She couldn't control her pupils."
+  },
+  {
+   "id": 537,
+   "s": "What's a teacher's favorite nation?",
+   "p": "Explanation."
+  },
+  {
+   "id": 538,
+   "s": "Why are baseball games played at night?",
+   "p": "Because bats sleep during the day."
+  },
+  {
+   "id": 539,
+   "s": "Why do soccer players do well in school?",
+   "p": "They use their heads."
+  },
+  {
+   "id": 540,
+   "s": "What did the sun say when it met the Earth?",
+   "p": "Pleased to heat you."
+  },
+  {
+   "id": 541,
+   "s": "Why did the scientist go to the beach?",
+   "p": "To test the waters."
+  },
+  {
+   "id": 542,
+   "s": "What did the snowflake say to the road?",
+   "p": "Let's stick together."
+  },
+  {
+   "id": 543,
+   "s": "What do snowmen call their kids?",
+   "p": "Chill-dren."
+  },
+  {
+   "id": 544,
+   "s": "What do you call a cat on the beach at Christmas?",
+   "p": "Sandy Claws."
+  },
+  {
+   "id": 545,
+   "s": "What did one lightbulb say to the other?",
+   "p": "I love you a watt."
+  },
+  {
+   "id": 546,
+   "s": "What kind of car does a sheep drive?",
+   "p": "A Lamborghini."
+  },
+  {
+   "id": 547,
+   "s": "Why did the passport feel so stressed?",
+   "p": "It had too many issues."
+  },
+  {
+   "id": 548,
+   "s": "Why was the cloud so good at football?",
+   "p": "It always stormed the field."
   }
  ]
 }
