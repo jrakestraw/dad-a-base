@@ -1,6 +1,6 @@
 {
- "version": 9,
- "updated": "2026-12-07",
+ "version": 10,
+ "updated": "2026-12-14",
  "jokes": [
   {
    "id": 1,
@@ -2741,6 +2741,131 @@
    "id": 548,
    "s": "Why was the cloud so good at football?",
    "p": "It always stormed the field."
+  },
+  {
+   "id": 549,
+   "s": "Why did the cantaloupe jump into the pool?",
+   "p": "It wanted to be a watermelon."
+  },
+  {
+   "id": 550,
+   "s": "What do you call a nut that sneezes?",
+   "p": "A cashew."
+  },
+  {
+   "id": 551,
+   "s": "How do you make an egg roll?",
+   "p": "You push it."
+  },
+  {
+   "id": 552,
+   "s": "What do you call a pig with three eyes?",
+   "p": "A piiig."
+  },
+  {
+   "id": 553,
+   "s": "What kind of bird works at a construction site?",
+   "p": "A crane."
+  },
+  {
+   "id": 554,
+   "s": "Why do bears have fur coats?",
+   "p": "Fur protection."
+  },
+  {
+   "id": 555,
+   "s": "Why do birds fly south for the winter?",
+   "p": "It's too far to walk."
+  },
+  {
+   "id": 556,
+   "s": "Why are frogs so good at baseball?",
+   "p": "They catch all the pop flies."
+  },
+  {
+   "id": 557,
+   "s": "I used to be afraid of hurdles.",
+   "p": "But I got over it."
+  },
+  {
+   "id": 558,
+   "s": "What's a pirate's favorite school subject?",
+   "p": "Arrrt."
+  },
+  {
+   "id": 559,
+   "s": "Why was the geometry book so cute?",
+   "p": "It was full of acute angles."
+  },
+  {
+   "id": 560,
+   "s": "What do you call an angle that got in a crash?",
+   "p": "A wreck-tangle."
+  },
+  {
+   "id": 561,
+   "s": "What did one ion say to the other ion?",
+   "p": "I've got my ion you."
+  },
+  {
+   "id": 562,
+   "s": "Why did the physics teacher stop dating the biology teacher?",
+   "p": "There was no chemistry."
+  },
+  {
+   "id": 563,
+   "s": "What's a squirrel's favorite holiday ballet?",
+   "p": "The Nutcracker."
+  },
+  {
+   "id": 564,
+   "s": "Why was the snowman looking through the bag of carrots?",
+   "p": "He was picking his nose."
+  },
+  {
+   "id": 565,
+   "s": "What do you call Santa when he runs out of money?",
+   "p": "Saint Nickel-less."
+  },
+  {
+   "id": 566,
+   "s": "How do you make a skeleton laugh?",
+   "p": "Tickle its funny bone."
+  },
+  {
+   "id": 567,
+   "s": "How does a vampire start a letter?",
+   "p": "Tomb it may concern."
+  },
+  {
+   "id": 568,
+   "s": "Why was the belt arrested?",
+   "p": "It held up a pair of pants."
+  },
+  {
+   "id": 569,
+   "s": "What did the guitar say to the guitarist?",
+   "p": "Stop picking on me."
+  },
+  {
+   "id": 570,
+   "s": "What do you get when you put a radio in the fridge?",
+   "p": "Cool music."
+  },
+  {
+   "id": 571,
+   "s": "Where do sharks go on vacation?",
+   "p": "Finland."
+  },
+  {
+   "id": 572,
+   "s": "What happens when the fog lifts in California?",
+   "p": "UCLA."
+  },
+  {
+   "id": 573,
+   "s": "What do you call a snobby crook going down the stairs?",
+   "p": "A condescending con descending."
   }
  ]
 }
